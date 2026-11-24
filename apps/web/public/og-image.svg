@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2b46"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="10" fill="url(#accent)"/>
+  <text x="80" y="260" fill="#ffffff" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="96" font-weight="800">职场肉鸽</text>
+  <text x="84" y="350" fill="#97a2b6" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="40">一次重来的职场人生，每一次抉择都算数。</text>
+  <text x="84" y="430" fill="#6366f1" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="28">出身 · 面试 · 入职 · 抉择 · 结局</text>
+  <rect x="84" y="486" width="300" height="66" rx="14" fill="url(#accent)"/>
+  <text x="234" y="528" fill="#0b0e14" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="32" font-weight="700" text-anchor="middle">开始游戏</text>
+</svg>

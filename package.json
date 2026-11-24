@@ -1,0 +1,18 @@
+{
+  "name": "workplace-roguelike",
+  "version": "0.1.0",
+  "private": true,
+  "description": "网页肉鸽类职场体验游戏（MVP 骨架）",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @wr/web",
+    "dev:server": "npm run dev --workspace @wr/server",
+    "build": "npm run build --workspace @wr/web",
+    "build:web": "node -e \"const{execSync}=require('child_process');const url=process.env.SITE_URL||(process.env.VERCEL_URL?'https://'+process.env.VERCEL_URL:'https://example.vercel.app');const env={...process.env,SITE_URL:url};execSync('npm run build --workspace @wr/web',{stdio:'inherit',env,shell:true})\"",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "rows": [
+    { "education": "专科", "major": "*", "school_tier": "*", "p_research": 0.02, "p_competition": 0.1, "p_internship": 0.35, "note": "专科科研极低，符合现实概率" },
+    { "education": "本科", "major": "计算机", "school_tier": "985", "p_research": 0.25, "p_competition": 0.4, "p_internship": 0.7 },
+    { "education": "本科", "major": "计算机", "school_tier": "二本", "p_research": 0.1, "p_competition": 0.2, "p_internship": 0.45 },
+    { "education": "硕士", "major": "*", "school_tier": "985", "p_research": 0.55, "p_competition": 0.45, "p_internship": 0.8 }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "hard": { "min": 0, "max": 100 },
+  "soft": [
+    { "stage": "入职第一周", "field": "pressure", "max": 60 }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "v1",
+  "industries": [
+    {
+      "industry_id": "internet",
+      "name": "互联网",
+      "description": "以产品与代码驱动的行业，节奏快、迭代猛，薪资天花板高但加班强度也高。",
+      "tier_distribution": { "大厂": 0.15, "中厂": 0.3, "小厂": 0.2, "国企": 0.05, "外企": 0.1, "创业公司": 0.2 },
+      "positions": [
+        { "position_id": "fe", "name": "前端开发工程师", "career_path": ["初级前端", "中级前端", "高级前端", "技术专家", "前端架构师"], "salary_range": { "min": 12000, "max": 45000 }, "entry_salary": 14000 },
+        { "position_id": "be", "name": "后端开发工程师", "career_path": ["初级后端", "中级后端", "高级后端", "技术专家", "后端架构师"], "salary_range": { "min": 14000, "max": 50000 }, "entry_salary": 16000 },
+        { "position_id": "pm", "name": "产品经理", "career_path": ["产品助理", "产品经理", "高级产品", "产品专家", "产品总监"], "salary_range": { "min": 13000, "max": 55000 }, "entry_salary": 15000 },
+        { "position_id": "design", "name": "UI/UX设计师", "career_path": ["初级设计师", "中级设计师", "高级设计师", "设计专家", "设计总监"], "salary_range": { "min": 10000, "max": 40000 }, "entry_salary": 12000 },
+        { "position_id": "da", "name": "数据分析师", "career_path": ["数据分析助理", "数据分析师", "高级分析师", "数据专家", "数据负责人"], "salary_range": { "min": 12000, "max": 45000 }, "entry_salary": 14000 },
+        { "position_id": "ops", "name": "运营专员", "career_path": ["运营助理", "运营专员", "高级运营", "运营专家", "运营总监"], "salary_range": { "min": 8000, "max": 30000 }, "entry_salary": 9000 },
+        { "position_id": "qa", "name": "测试工程师", "career_path": ["初级测试", "中级测试", "高级测试", "测试专家", "质量负责人"], "salary_range": { "min": 9000, "max": 35000 }, "entry_salary": 10000 }
+      ],
+      "event_tendencies": ["高强度加班", "需求频繁变更", "跨部门协作摩擦", "技术债堆积", "组织优化裁员"]
+    },
+    {
+      "industry_id": "manufacturing",
+      "name": "制造业",
+      "description": "重资产、重流程的行业，强调质量与交付，安全事故与供应链波动是常见风险点。",
+      "tier_distribution": { "大厂": 0.1, "中厂": 0.25, "小厂": 0.2, "国企": 0.25, "外企": 0.1, "创业公司": 0.1 },
+      "positions": [
+        { "position_id": "mech", "name": "机械设计工程师", "career_path": ["助理工程师", "设计工程师", "高级工程师", "主任工程师", "总工程师"], "salary_range": { "min": 8000, "max": 30000 }, "entry_salary": 9000 },
+        { "position_id": "process", "name": "工艺工程师", "career_path": ["工艺助理", "工艺工程师", "高级工艺", "工艺专家", "工艺总监"], "salary_range": { "min": 8000, "max": 28000 }, "entry_salary": 8500 },
+        { "position_id": "prod_sup", "name": "生产主管", "career_path": ["班组长", "生产主管", "车间主任", "生产经理", "厂长"], "salary_range": { "min": 9000, "max": 35000 }, "entry_salary": 10000 },
+        { "position_id": "quality", "name": "质量工程师", "career_path": ["质检员", "质量工程师", "高级质量", "质量经理", "质量总监"], "salary_range": { "min": 8000, "max": 30000 }, "entry_salary": 8500 },
+        { "position_id": "supply", "name": "供应链专员", "career_path": ["供应链助理", "供应链专员", "供应链主管", "供应链经理", "供应链总监"], "salary_range": { "min": 9000, "max": 35000 }, "entry_salary": 9500 },
+        { "position_id": "maintain", "name": "设备维护工程师", "career_path": ["维修技师", "维护工程师", "高级维护", "设备主管", "设备总监"], "salary_range": { "min": 7000, "max": 25000 }, "entry_salary": 7500 },
+        { "position_id": "procure", "name": "采购专员", "career_path": ["采购助理", "采购专员", "采购主管", "采购经理", "采购总监"], "salary_range": { "min": 7000, "max": 28000 }, "entry_salary": 7500 }
+      ],
+      "event_tendencies": ["生产安全事故", "质量返工", "供应链延误", "设备故障", "订单交付压力"]
+    },
+    {
+      "industry_id": "finance",
+      "name": "金融",
+      "description": "高薪高压的行业，强监管、重合规，业绩与风控是永恒的张力。",
+      "tier_distribution": { "大厂": 0.2, "中厂": 0.25, "小厂": 0.1, "国企": 0.3, "外企": 0.1, "创业公司": 0.05 },
+      "positions": [
+        { "position_id": "rm", "name": "客户经理", "career_path": ["客户助理", "客户经理", "高级客户经理", "团队主管", "部门总经理"], "salary_range": { "min": 8000, "max": 50000 }, "entry_salary": 9000 },
+        { "position_id": "risk", "name": "风控分析师", "career_path": ["风控助理", "风控分析师", "高级风控", "风控专家", "首席风控官"], "salary_range": { "min": 12000, "max": 45000 }, "entry_salary": 14000 },
+        { "position_id": "research", "name": "投资研究员", "career_path": ["研究助理", "研究员", "高级研究员", "研究总监", "首席研究员"], "salary_range": { "min": 15000, "max": 60000 }, "entry_salary": 17000 },
+        { "position_id": "credit", "name": "信贷审核员", "career_path": ["审核助理", "审核专员", "高级审核", "审核主管", "审核总监"], "salary_range": { "min": 9000, "max": 35000 }, "entry_salary": 10000 },
+        { "position_id": "advisor", "name": "理财顾问", "career_path": ["理财助理", "理财顾问", "高级顾问", "团队主管", "财富总监"], "salary_range": { "min": 8000, "max": 50000 }, "entry_salary": 9000 },
+        { "position_id": "compliance", "name": "合规专员", "career_path": ["合规助理", "合规专员", "高级合规", "合规经理", "合规总监"], "salary_range": { "min": 12000, "max": 40000 }, "entry_salary": 13000 },
+        { "position_id": "fin_da", "name": "金融数据分析师", "career_path": ["数据助理", "数据分析师", "高级分析师", "数据专家", "数据负责人"], "salary_range": { "min": 12000, "max": 45000 }, "entry_salary": 14000 }
+      ],
+      "event_tendencies": ["合规审查", "业绩冲刺压力", "客户纠纷", "监管政策变化", "信贷风险暴露"]
+    },
+    {
+      "industry_id": "healthcare",
+      "name": "医疗",
+      "description": "关乎生命与健康的行业，专业门槛高，医患沟通与伦理是独特挑战。",
+      "tier_distribution": { "大厂": 0.1, "中厂": 0.2, "小厂": 0.15, "国企": 0.35, "外企": 0.1, "创业公司": 0.1 },
+      "positions": [
+        { "position_id": "doctor", "name": "临床医生", "career_path": ["住院医师", "主治医师", "副主任医师", "主任医师", "学科带头人"], "salary_range": { "min": 12000, "max": 60000 }, "entry_salary": 14000 },
+        { "position_id": "nurse", "name": "护士", "career_path": ["护士", "护师", "主管护师", "副主任护师", "主任护师"], "salary_range": { "min": 6000, "max": 20000 }, "entry_salary": 7000 },
+        { "position_id": "pharmacist", "name": "药剂师", "career_path": ["药士", "药师", "主管药师", "副主任药师", "主任药师"], "salary_range": { "min": 7000, "max": 25000 }, "entry_salary": 7500 },
+        { "position_id": "imaging", "name": "医学影像技师", "career_path": ["技师", "主管技师", "副主任技师", "主任技师", "影像科负责人"], "salary_range": { "min": 7000, "max": 22000 }, "entry_salary": 7500 },
+        { "position_id": "med_sales", "name": "医疗设备销售", "career_path": ["销售代表", "高级销售", "区域经理", "大区总监", "销售总经理"], "salary_range": { "min": 8000, "max": 40000 }, "entry_salary": 9000 },
+        { "position_id": "health_mgr", "name": "健康管理师", "career_path": ["健康顾问", "健康管理师", "高级管理师", "项目主管", "健康中心负责人"], "salary_range": { "min": 6000, "max": 25000 }, "entry_salary": 6500 },
+        { "position_id": "med_editor", "name": "医学编辑", "career_path": ["编辑助理", "医学编辑", "高级编辑", "编辑主管", "内容总监"], "salary_range": { "min": 7000, "max": 25000 }, "entry_salary": 7500 }
+      ],
+      "event_tendencies": ["医患沟通冲突", "医疗事故风险", "排班过载", "院感防控", "伦理审查"]
+    },
+    {
+      "industry_id": "education",
+      "name": "教育",
+      "description": "重口碑、重服务的行业，家长与政策双重压力，课程质量是生命线。",
+      "tier_distribution": { "大厂": 0.1, "中厂": 0.2, "小厂": 0.3, "国企": 0.15, "外企": 0.05, "创业公司": 0.2 },
+      "positions": [
+        { "position_id": "teacher", "name": "教师", "career_path": ["见习教师", "教师", "骨干教师", "学科带头人", "教学总监"], "salary_range": { "min": 6000, "max": 25000 }, "entry_salary": 7000 },
+        { "position_id": "course_design", "name": "课程设计师", "career_path": ["课程助理", "课程设计师", "高级课程设计", "课程专家", "教研总监"], "salary_range": { "min": 8000, "max": 30000 }, "entry_salary": 9000 },
+        { "position_id": "academic_mgr", "name": "教务管理", "career_path": ["教务助理", "教务专员", "教务主管", "教务经理", "校区负责人"], "salary_range": { "min": 6000, "max": 22000 }, "entry_salary": 6500 },
+        { "position_id": "researcher", "name": "教研员", "career_path": ["教研助理", "教研员", "高级教研员", "教研主管", "教研总监"], "salary_range": { "min": 8000, "max": 30000 }, "entry_salary": 9000 },
+        { "position_id": "head_teacher", "name": "班主任", "career_path": ["副班主任", "班主任", "年级组长", "教务主任", "副校长"], "salary_range": { "min": 6000, "max": 20000 }, "entry_salary": 6500 },
+        { "position_id": "edu_advisor", "name": "教育顾问", "career_path": ["课程顾问", "教育顾问", "高级顾问", "咨询主管", "咨询总监"], "salary_range": { "min": 7000, "max": 30000 }, "entry_salary": 7500 },
+        { "position_id": "admission", "name": "招生专员", "career_path": ["招生助理", "招生专员", "招生主管", "招生经理", "招生总监"], "salary_range": { "min": 6000, "max": 25000 }, "entry_salary": 6500 }
+      ],
+      "event_tendencies": ["家长投诉", "课程迭代", "招生压力", "师资流失", "政策调整"]
+    },
+    {
+      "industry_id": "culture_creative",
+      "name": "文创",
+      "description": "靠创意与内容吃饭的行业，项目制为主，甲方需求与流量焦虑是常态。",
+      "tier_distribution": { "大厂": 0.05, "中厂": 0.15, "小厂": 0.3, "国企": 0.1, "外企": 0.05, "创业公司": 0.35 },
+      "positions": [
+        { "position_id": "planner", "name": "内容策划", "career_path": ["策划助理", "内容策划", "高级策划", "策划主管", "创意总监"], "salary_range": { "min": 8000, "max": 30000 }, "entry_salary": 9000 },
+        { "position_id": "copywriter", "name": "文案", "career_path": ["文案助理", "文案", "资深文案", "文案主管", "创意总监"], "salary_range": { "min": 7000, "max": 28000 }, "entry_salary": 7500 },
+        { "position_id": "visual", "name": "视觉设计师", "career_path": ["初级设计", "视觉设计师", "资深设计", "设计主管", "美术总监"], "salary_range": { "min": 8000, "max": 35000 }, "entry_salary": 9000 },
+        { "position_id": "editor", "name": "视频剪辑师", "career_path": ["剪辑助理", "剪辑师", "资深剪辑", "剪辑主管", "后期总监"], "salary_range": { "min": 7000, "max": 30000 }, "entry_salary": 7500 },
+        { "position_id": "new_media", "name": "新媒体运营", "career_path": ["运营助理", "新媒体运营", "资深运营", "运营主管", "运营总监"], "salary_range": { "min": 7000, "max": 28000 }, "entry_salary": 7500 },
+        { "position_id": "director", "name": "编导", "career_path": ["编导助理", "编导", "资深编导", "内容主管", "内容总监"], "salary_range": { "min": 8000, "max": 35000 }, "entry_salary": 9000 },
+        { "position_id": "illustrator", "name": "插画师", "career_path": ["插画助理", "插画师", "资深插画师", "主美", "美术总监"], "salary_range": { "min": 7000, "max": 30000 }, "entry_salary": 7500 }
+      ],
+      "event_tendencies": ["项目延期", "创意分歧", "甲方反复改需求", "版权纠纷", "流量焦虑"]
+    }
+  ]
+}

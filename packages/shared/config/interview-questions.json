@@ -1,0 +1,289 @@
+{
+  "schema_version": "v2",
+  "questions": [
+    { "id": "corp_common_conflict", "style": "corporate", "major": "*", "difficulty": 1, "question": "请讲一次你与同事意见冲突的经历，你是怎么处理的？", "options": [
+      { "id": "a", "label": "坚持自己的方案，据理力争到底", "score": 55, "tags": ["assertive"], "intent": "selfish" },
+      { "id": "b", "label": "先听对方理由，再用数据比对两种方案并邀请上级一起评估", "score": 88, "tags": ["honest", "diligent", "teamwork"], "intent": "help" },
+      { "id": "c", "label": "算了，按对方说的做，避免伤和气", "score": 45, "tags": ["avoidance"], "intent": "neutral" }
+    ] },
+    { "id": "corp_common_deadline", "style": "corporate", "major": "*", "difficulty": 2, "question": "项目交付前两天发现一个不影响上线的瑕疵，客户明天要看演示，你会？", "options": [
+      { "id": "a", "label": "如实告知客户并给出修复时间表，演示照常进行", "score": 90, "tags": ["honest", "integrity"], "intent": "help" },
+      { "id": "b", "label": "先瞒着，等演示结束若没人发现就算了", "score": 35, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "连夜加班修好，不告诉任何人", "score": 68, "tags": ["diligent", "healthy"], "intent": "support" }
+    ] },
+    { "id": "corp_common_mistake", "style": "corporate", "major": "*", "difficulty": 1, "question": "你负责的工作出了差错，影响了团队进度，你会？", "options": [
+      { "id": "a", "label": "主动上报并说明原因，同时给出补救方案", "score": 92, "tags": ["honest", "integrity", "diligent"], "intent": "help" },
+      { "id": "b", "label": "先自己悄悄补救，补不上再说", "score": 52, "tags": ["diligent"], "intent": "neutral" },
+      { "id": "c", "label": "责任不全在我，先看看流程哪里有问题", "score": 40, "tags": ["selfish"], "intent": "oppose" }
+    ] },
+    { "id": "corp_common_overtime", "style": "corporate", "major": "*", "difficulty": 2, "question": "连续一周高强度加班后，领导又临时加派任务，你会？", "options": [
+      { "id": "a", "label": "说明当前负荷，与领导协商优先级和交付时间", "score": 86, "tags": ["honest", "communication", "healthy"], "intent": "help" },
+      { "id": "b", "label": "直接拒绝，强调劳动法保护", "score": 48, "tags": ["assertive"], "intent": "oppose" },
+      { "id": "c", "label": "咬牙接下来，什么也不说", "score": 58, "tags": ["diligent"], "intent": "support" }
+    ] },
+    { "id": "corp_common_praise", "style": "corporate", "major": "*", "difficulty": 3, "question": "你的方案被采纳并获得表扬，但同事暗示你抢了团队的功劳，你会？", "options": [
+      { "id": "a", "label": "在汇报中明确列出团队的贡献，并私下感谢相关同事", "score": 92, "tags": ["honest", "teamwork", "loyalty"], "intent": "help" },
+      { "id": "b", "label": "功劳就是我的，不必理会他人的酸话", "score": 38, "tags": ["selfish"], "intent": "oppose" },
+      { "id": "c", "label": "刻意把功劳都让出去，避免被人嫉妒", "score": 55, "tags": ["avoidance"], "intent": "neutral" }
+    ] },
+    { "id": "corp_common_confidential", "style": "corporate", "major": "*", "difficulty": 3, "question": "你发现一位关系不错的同事泄露了公司机密，你会？", "options": [
+      { "id": "a", "label": "按合规流程上报，并提醒他尽快止损", "score": 90, "tags": ["integrity", "honest"], "intent": "help" },
+      { "id": "b", "label": "私下劝他别再犯，但不向公司报告", "score": 48, "tags": ["loyalty"], "intent": "neutral" },
+      { "id": "c", "label": "与我无关，装作不知道", "score": 32, "tags": ["selfish"], "intent": "oppose" }
+    ] },
+
+    { "id": "corp_major_cs_1", "style": "corporate", "major": "计算机", "difficulty": 1, "question": "面试计算机岗位：两个实现都能完成需求，一个快但难维护，一个慢但结构清晰，你怎么选？", "options": [
+      { "id": "a", "label": "结合项目周期与后续迭代评估，在关键路径上保证质量、次要处兼顾速度", "score": 88, "tags": ["diligent", "logical"], "intent": "help" },
+      { "id": "b", "label": "一律选快的，先上线最重要", "score": 45, "tags": ["risky"], "intent": "neutral" },
+      { "id": "c", "label": "一律选结构清晰的，性能不重要", "score": 50, "tags": ["avoidance"], "intent": "watch" }
+    ] },
+    { "id": "corp_major_cs_2", "style": "corporate", "major": "计算机", "difficulty": 2, "question": "线上系统出现内存泄漏，日志缺少线索，你会怎么定位？", "options": [
+      { "id": "a", "label": "用监控与堆栈快照复现问题，逐层缩小到具体模块并加回归测试", "score": 91, "tags": ["diligent", "logical", "honest"], "intent": "help" },
+      { "id": "b", "label": "定时重启服务掩盖问题", "score": 34, "tags": ["dishonest", "risky"], "intent": "oppose" },
+      { "id": "c", "label": "等真出问题了再说", "score": 30, "tags": ["lazy"], "intent": "watch" }
+    ] },
+    { "id": "corp_major_cs_3", "style": "corporate", "major": "计算机", "difficulty": 3, "question": "技术负责人要求你在未充分测试的情况下上线核心重构，你会？", "options": [
+      { "id": "a", "label": "说明风险与回滚方案，建议分阶段灰度发布并保留开关", "score": 90, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "照做，出问题再修", "score": 38, "tags": ["risky"], "intent": "oppose" },
+      { "id": "c", "label": "直接拒绝，坚持必须全量测试", "score": 60, "tags": ["assertive"], "intent": "neutral" }
+    ] },
+
+    { "id": "corp_major_se_1", "style": "corporate", "major": "软件工程", "difficulty": 1, "question": "团队里有人提交代码从不写测试，你会？", "options": [
+      { "id": "a", "label": "沟通说明测试的价值，并在评审中一起补上关键用例", "score": 87, "tags": ["teamwork", "diligent"], "intent": "help" },
+      { "id": "b", "label": "与我无关，管好自己就行", "score": 42, "tags": ["selfish"], "intent": "neutral" },
+      { "id": "c", "label": "直接在群里指责对方", "score": 36, "tags": ["hostile"], "intent": "oppose" }
+    ] },
+    { "id": "corp_major_se_2", "style": "corporate", "major": "软件工程", "difficulty": 2, "question": "项目临近交付，测试发现一个偶发的严重缺陷，你会？", "options": [
+      { "id": "a", "label": "优先复现和定位，评估影响面，必要时推迟发布并及时同步相关方", "score": 92, "tags": ["integrity", "diligent", "honest"], "intent": "help" },
+      { "id": "b", "label": "偶发问题先记下来，下次迭代再修", "score": 40, "tags": ["risky"], "intent": "oppose" },
+      { "id": "c", "label": "把缺陷等级调低以便如期发布", "score": 30, "tags": ["dishonest"], "intent": "oppose" }
+    ] },
+    { "id": "corp_major_se_3", "style": "corporate", "major": "软件工程", "difficulty": 3, "question": "历史遗留系统技术债很重，产品又要求持续加新功能，你会？", "options": [
+      { "id": "a", "label": "建立技术债清单，按业务价值排序，在每个迭代中安排一定比例重构", "score": 90, "tags": ["diligent", "logical", "integrity"], "intent": "help" },
+      { "id": "b", "label": "全部推倒重写，先停掉业务需求", "score": 52, "tags": ["risky"], "intent": "neutral" },
+      { "id": "c", "label": "只管堆功能，债越积越多以后再说", "score": 34, "tags": ["lazy"], "intent": "watch" }
+    ] },
+
+    { "id": "corp_major_ee_1", "style": "corporate", "major": "电子信息", "difficulty": 1, "question": "电路调试时测量数据与理论值偏差较大，你会？", "options": [
+      { "id": "a", "label": "先检查仪器校准与接线，再逐级排查器件参数", "score": 88, "tags": ["diligent", "logical"], "intent": "help" },
+      { "id": "b", "label": "认为理论值有问题，直接改设计", "score": 44, "tags": ["risky"], "intent": "neutral" },
+      { "id": "c", "label": "差不多就行，不影响点亮", "score": 38, "tags": ["lazy"], "intent": "watch" }
+    ] },
+    { "id": "corp_major_ee_2", "style": "corporate", "major": "电子信息", "difficulty": 2, "question": "量产前发现某批次元件参数漂移，供应商坚持说是正常的，你会？", "options": [
+      { "id": "a", "label": "抽样复测并加严检验标准，用数据 Supplier 沟通或启动备供", "score": 90, "tags": ["integrity", "diligent", "honest"], "intent": "help" },
+      { "id": "b", "label": "既然供应商说正常就放行", "score": 36, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "全部退货，不考虑交期影响", "score": 55, "tags": ["assertive"], "intent": "neutral" }
+    ] },
+    { "id": "corp_major_ee_3", "style": "corporate", "major": "电子信息", "difficulty": 3, "question": "产品EMC测试不过，但改版会延误交付，你会？", "options": [
+      { "id": "a", "label": "定位干扰源做最小改动，评估合规风险后向管理层如实汇报并给出选项", "score": 91, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "先出货，认证后面再补", "score": 30, "tags": ["dishonest", "risky"], "intent": "oppose" },
+      { "id": "c", "label": "把责任推给测试环境", "score": 32, "tags": ["selfish"], "intent": "oppose" }
+    ] },
+
+    { "id": "corp_major_me_1", "style": "corporate", "major": "机械工程", "difficulty": 1, "question": "你设计的零件在试装时配合过紧，你会？", "options": [
+      { "id": "a", "label": "实测尺寸链，找出公差累积原因后修改图纸并重新验证", "score": 88, "tags": ["diligent", "logical"], "intent": "help" },
+      { "id": "b", "label": "让装配师傅打磨一下将就装上", "score": 46, "tags": ["risky"], "intent": "neutral" },
+      { "id": "c", "label": "是加工的问题，与我设计无关", "score": 36, "tags": ["selfish"], "intent": "oppose" }
+    ] },
+    { "id": "corp_major_me_2", "style": "corporate", "major": "机械工程", "difficulty": 2, "question": "为降成本，采购提出替换一种关键材料，你会？", "options": [
+      { "id": "a", "label": "先做材料性能与寿命验证，确认满足安全裕度后再决定替换", "score": 91, "tags": ["integrity", "diligent", "honest"], "intent": "help" },
+      { "id": "b", "label": "只要便宜就用，成本优先", "score": 32, "tags": ["risky"], "intent": "oppose" },
+      { "id": "c", "label": "一概反对，不愿做任何变更", "score": 50, "tags": ["avoidance"], "intent": "neutral" }
+    ] },
+    { "id": "corp_major_me_3", "style": "corporate", "major": "机械工程", "difficulty": 3, "question": "设备试运行中出现异常振动，但订单交期在即，你会？", "options": [
+      { "id": "a", "label": "停机排查根源，评估安全风险，必要时延期交付并如实告知客户", "score": 92, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "带病运行，先赶完订单", "score": 28, "tags": ["dishonest", "risky"], "intent": "oppose" },
+      { "id": "c", "label": "降低设备转速掩盖振动", "score": 42, "tags": ["risky"], "intent": "neutral" }
+    ] },
+
+    { "id": "corp_major_au_1", "style": "corporate", "major": "自动化", "difficulty": 1, "question": "产线PLC程序偶发误触发，你会先从哪里入手？", "options": [
+      { "id": "a", "label": "抓信号时序与程序扫描周期，复现后定位传感器抖动或逻辑竞态", "score": 90, "tags": ["diligent", "logical"], "intent": "help" },
+      { "id": "b", "label": "把触发阈值调大，先让产线跑起来", "score": 50, "tags": ["risky"], "intent": "neutral" },
+      { "id": "c", "label": "概率性问题不用管", "score": 32, "tags": ["lazy"], "intent": "watch" }
+    ] },
+    { "id": "corp_major_au_2", "style": "corporate", "major": "自动化", "difficulty": 2, "question": "改造产线时需要在不停机情况下切换控制逻辑，你会？", "options": [
+      { "id": "a", "label": "制定详细切换方案与回退预案，在停线窗口灰度验证并全程监护", "score": 91, "tags": ["diligent", "integrity", "logical"], "intent": "help" },
+      { "id": "b", "label": "直接在线修改程序，边跑边看", "score": 30, "tags": ["risky"], "intent": "oppose" },
+      { "id": "c", "label": "让夜班同事去操作，自己不担责", "score": 36, "tags": ["selfish"], "intent": "oppose" }
+    ] },
+    { "id": "corp_major_au_3", "style": "corporate", "major": "自动化", "difficulty": 3, "question": "安全联锁被现场为了效率短接，你发现后会？", "options": [
+      { "id": "a", "label": "立即制止并恢复联锁，说明安全风险，推动从工艺上解决效率问题", "score": 94, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "既然大家都这么做，就默认允许", "score": 26, "tags": ["dishonest", "risky"], "intent": "oppose" },
+      { "id": "c", "label": "口头提醒但不强制恢复", "score": 48, "tags": ["avoidance"], "intent": "neutral" }
+    ] },
+
+    { "id": "corp_major_em_1", "style": "corporate", "major": "经济管理", "difficulty": 1, "question": "两个项目都号称高回报，但资源只够做一个，你会怎么决策？", "options": [
+      { "id": "a", "label": "用统一的ROI与风险评估框架对比，并向决策层说明假设", "score": 89, "tags": ["logical", "honest"], "intent": "help" },
+      { "id": "b", "label": "选听起来更热闹的那个", "score": 42, "tags": ["risky"], "intent": "neutral" },
+      { "id": "c", "label": "两个都答应，资源平均分配", "score": 46, "tags": ["avoidance"], "intent": "watch" }
+    ] },
+    { "id": "corp_major_em_2", "style": "corporate", "major": "经济管理", "difficulty": 2, "question": "财务报表显示利润增长，但现金流持续为负，你会？", "options": [
+      { "id": "a", "label": "深入分析应收账款与库存周转，提示流动性风险并提出改善措施", "score": 92, "tags": ["integrity", "diligent", "logical"], "intent": "help" },
+      { "id": "b", "label": "利润增长就行，现金流不重要", "score": 34, "tags": ["risky"], "intent": "oppose" },
+      { "id": "c", "label": "把这归为会计口径问题，不加深究", "score": 40, "tags": ["selfish"], "intent": "neutral" }
+    ] },
+    { "id": "corp_major_em_3", "style": "corporate", "major": "经济管理", "difficulty": 3, "question": "业务要求你在报告中美化数据以争取预算，你会？", "options": [
+      { "id": "a", "label": "坚持真实数据，同时提供更有说服力的分析与替代预算方案", "score": 93, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "按业务要求调整数字，反正只是内部报告", "score": 28, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "把责任推给数据来源部门", "score": 38, "tags": ["selfish"], "intent": "neutral" }
+    ] },
+
+    { "id": "corp_major_cm_1", "style": "corporate", "major": "文学传媒", "difficulty": 1, "question": "一篇重要稿件发布前，你发现标题可能引起误解，你会？", "options": [
+      { "id": "a", "label": "核对事实并修改标题，必要时加说明性副标题", "score": 89, "tags": ["integrity", "diligent"], "intent": "help" },
+      { "id": "b", "label": "争议标题更有流量，保留", "score": 40, "tags": ["risky"], "intent": "neutral" },
+      { "id": "c", "label": "让领导决定，自己不发表意见", "score": 54, "tags": ["avoidance"], "intent": "watch" }
+    ] },
+    { "id": "corp_major_cm_2", "style": "corporate", "major": "文学传媒", "difficulty": 2, "question": "品牌稿件发布后发现一处事实性错误，你作为内容负责人会？", "options": [
+      { "id": "a", "label": "立即更正并公开说明，复盘审核流程避免再犯", "score": 92, "tags": ["honest", "integrity", "diligent"], "intent": "help" },
+      { "id": "b", "label": "悄悄改掉，尽量不让更多人注意到", "score": 42, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "热度正好，错误无伤大雅", "score": 34, "tags": ["risky"], "intent": "neutral" }
+    ] },
+    { "id": "corp_major_cm_3", "style": "corporate", "major": "文学传媒", "difficulty": 3, "question": "客户要求你在报道中隐晦地贬低其竞争对手，你会？", "options": [
+      { "id": "a", "label": "拒绝不实表述，提供基于事实的客观对比方案供客户选择", "score": 91, "tags": ["integrity", "honest"], "intent": "help" },
+      { "id": "b", "label": "客户是甲方，按他们说的写", "score": 30, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "用模糊措辞打擦边球", "score": 44, "tags": ["risky"], "intent": "neutral" }
+    ] },
+
+    { "id": "corp_major_law_1", "style": "corporate", "major": "法学", "difficulty": 1, "question": "业务部门拿来一份对方起草的合同让你审，你会？", "options": [
+      { "id": "a", "label": "逐条核对权利义务与风险条款，标注需要修改的地方并说明理由", "score": 90, "tags": ["diligent", "integrity"], "intent": "help" },
+      { "id": "b", "label": "大致扫一眼，没大问题就签字", "score": 36, "tags": ["lazy", "risky"], "intent": "oppose" },
+      { "id": "c", "label": "全部打回让对方重写", "score": 50, "tags": ["avoidance"], "intent": "neutral" }
+    ] },
+    { "id": "corp_major_law_2", "style": "corporate", "major": "法学", "difficulty": 2, "question": "业务部门希望推进一个合规边界模糊的项目，你作为法务会？", "options": [
+      { "id": "a", "label": "梳理法律与监管依据，明确红线并提供可落地的合规替代方案", "score": 92, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "只要领导签字就照办", "score": 34, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "一概否决，不做任何解释", "score": 50, "tags": ["avoidance"], "intent": "neutral" }
+    ] },
+    { "id": "corp_major_law_3", "style": "corporate", "major": "法学", "difficulty": 3, "question": "公司已卷入一场诉讼，对方证据对你方不利，你作为法务会？", "options": [
+      { "id": "a", "label": "客观评估胜诉概率与风险，及时上报并制定应诉与和解双方案", "score": 93, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "隐瞒不利证据，报喜不报忧", "score": 26, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "建议拖延应诉，走一步看一步", "score": 38, "tags": ["avoidance", "risky"], "intent": "watch" }
+    ] },
+
+    { "id": "civil_common_role", "style": "civil", "major": "*", "difficulty": 1, "question": "你为什么报考这个岗位？请结合岗位特点谈谈。", "options": [
+      { "id": "a", "label": "想要一份稳定工作，福利有保障", "score": 45, "tags": ["stability"], "intent": "neutral" },
+      { "id": "b", "label": "认同公共服务的价值，希望在基层解决群众实际问题", "score": 90, "tags": ["integrity", "helpful", "loyalty"], "intent": "help" },
+      { "id": "c", "label": "父母建议报考，自己也觉得不错", "score": 60, "tags": ["loyalty"], "intent": "neutral" }
+    ] },
+    { "id": "civil_common_situation", "style": "civil", "major": "*", "difficulty": 2, "question": "群众来办事，因材料不全无法办理，情绪激动指责你，你会？", "options": [
+      { "id": "a", "label": "耐心解释政策依据，列出补齐材料的清单并提供指引", "score": 92, "tags": ["helpful", "patience", "integrity"], "intent": "help" },
+      { "id": "b", "label": "按规定办不了就是办不了，让他去找领导", "score": 38, "tags": ["indifference"], "intent": "oppose" },
+      { "id": "c", "label": "为平息情绪，先违规帮他办了", "score": 42, "tags": ["risky"], "intent": "support" }
+    ] },
+    { "id": "civil_common_integrity", "style": "civil", "major": "*", "difficulty": 2, "question": "领导让你做一件你觉得程序上有瑕疵的事，你会？", "options": [
+      { "id": "a", "label": "先执行，但保留书面记录并适时提出合规建议", "score": 78, "tags": ["loyalty", "integrity"], "intent": "support" },
+      { "id": "b", "label": "明确拒绝并向上级机关反映", "score": 66, "tags": ["integrity", "assertive"], "intent": "oppose" },
+      { "id": "c", "label": "领导说了算，照做即可", "score": 40, "tags": ["loyalty"], "intent": "neutral" }
+    ] },
+    { "id": "civil_common_teamwork", "style": "civil", "major": "*", "difficulty": 1, "question": "你和同事共同完成一项任务，同事消极怠工，你怎么办？", "options": [
+      { "id": "a", "label": "主动沟通了解原因，合理分工并互相补位", "score": 86, "tags": ["teamwork", "helpful"], "intent": "help" },
+      { "id": "b", "label": "上报领导，请求调换搭档", "score": 55, "tags": ["assertive"], "intent": "neutral" },
+      { "id": "c", "label": "不管，自己做完自己的部分", "score": 42, "tags": ["selfish"], "intent": "oppose" }
+    ] },
+    { "id": "civil_common_learning", "style": "civil", "major": "*", "difficulty": 3, "question": "入职后发现岗位涉及大量你不熟悉的新政策，你会？", "options": [
+      { "id": "a", "label": "制定学习计划，向同事请教并在实践中归纳总结经验", "score": 90, "tags": ["diligent", "learning"], "intent": "help" },
+      { "id": "b", "label": "等组织培训，培训前先维持现状", "score": 55, "tags": ["avoidance"], "intent": "neutral" },
+      { "id": "c", "label": "凭经验办，边干边说不会也正常", "score": 40, "tags": ["risky"], "intent": "watch" }
+    ] },
+    { "id": "civil_common_pressure", "style": "civil", "major": "*", "difficulty": 3, "question": "多项紧急任务同时压来，且都要求当天完成，你会？", "options": [
+      { "id": "a", "label": "按轻重缓急排序，及时上报冲突并申请协调资源", "score": 89, "tags": ["diligent", "honest", "logical"], "intent": "help" },
+      { "id": "b", "label": "全部接下来，尽力而为，做不完再说", "score": 58, "tags": ["diligent"], "intent": "support" },
+      { "id": "c", "label": "挑最容易的先做，其余顺延", "score": 44, "tags": ["avoidance"], "intent": "watch" }
+    ] },
+    { "id": "civil_common_service", "style": "civil", "major": "*", "difficulty": 2, "question": "办事群众对你的答复不满意，说要投诉你，你会？", "options": [
+      { "id": "a", "label": "耐心听取诉求，复核办理过程，并告知正规投诉渠道", "score": 90, "tags": ["helpful", "patience", "integrity"], "intent": "help" },
+      { "id": "b", "label": "让他随便投诉，我问心无愧", "score": 48, "tags": ["indifference"], "intent": "neutral" },
+      { "id": "c", "label": "为了不被投诉，突破规定满足其要求", "score": 32, "tags": ["risky"], "intent": "oppose" }
+    ] },
+    { "id": "civil_common_rule", "style": "civil", "major": "*", "difficulty": 1, "question": "你怎么理解'依法行政'？", "options": [
+      { "id": "a", "label": "严格依照法律法规和程序办事，同时兼顾情理与服务", "score": 90, "tags": ["integrity", "honest"], "intent": "help" },
+      { "id": "b", "label": "领导说了算，按领导指示办", "score": 40, "tags": ["loyalty"], "intent": "neutral" },
+      { "id": "c", "label": "灵活处理，规定是死的", "score": 42, "tags": ["risky"], "intent": "oppose" }
+    ] },
+
+    { "id": "civil_major_cs_1", "style": "civil", "major": "计算机", "difficulty": 1, "question": "单位信息系统需要升级，你会怎么保证平稳过渡？", "options": [
+      { "id": "a", "label": "做好需求梳理与数据备份，先试点再全面推广并保留回退方案", "score": 90, "tags": ["diligent", "logical"], "intent": "help" },
+      { "id": "b", "label": "直接上线，边用边改", "score": 40, "tags": ["risky"], "intent": "oppose" },
+      { "id": "c", "label": "能不升就不升，保持稳定", "score": 50, "tags": ["avoidance"], "intent": "watch" }
+    ] },
+    { "id": "civil_major_cs_2", "style": "civil", "major": "计算机", "difficulty": 2, "question": "你发现系统存在数据安全隐患，作为技术岗你会？", "options": [
+      { "id": "a", "label": "评估风险等级，按流程上报并提出分阶段整改方案", "score": 91, "tags": ["integrity", "diligent", "honest"], "intent": "help" },
+      { "id": "b", "label": "问题不严重，先放着", "score": 38, "tags": ["lazy", "risky"], "intent": "watch" },
+      { "id": "c", "label": "自己偷偷改配置，不记录在案", "score": 46, "tags": ["risky"], "intent": "neutral" }
+    ] },
+    { "id": "civil_major_cs_3", "style": "civil", "major": "计算机", "difficulty": 3, "question": "上级要求你批量导出办事群众数据用于非正式分析，你会？", "options": [
+      { "id": "a", "label": "说明数据安全与隐私保护要求，建议脱敏处理并按审批流程执行", "score": 93, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "领导要求就照办", "score": 28, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "直接拒绝，不做任何解释", "score": 58, "tags": ["assertive"], "intent": "neutral" }
+    ] },
+
+    { "id": "civil_major_em_1", "style": "civil", "major": "经济管理", "difficulty": 1, "question": "单位要压缩行政开支，你负责方案，你会？", "options": [
+      { "id": "a", "label": "摸清各项支出明细，优先削减非必要开销并保障重点工作", "score": 90, "tags": ["diligent", "logical", "integrity"], "intent": "help" },
+      { "id": "b", "label": "一刀切全部砍掉，简单省事", "score": 45, "tags": ["risky"], "intent": "neutral" },
+      { "id": "c", "label": "把难题推给其他部门", "score": 34, "tags": ["selfish"], "intent": "oppose" }
+    ] },
+    { "id": "civil_major_em_2", "style": "civil", "major": "经济管理", "difficulty": 2, "question": "年度预算执行进度落后，领导要求你'想办法把钱花出去'，你会？", "options": [
+      { "id": "a", "label": "核查进度滞后的真实原因，按实际需求与绩效调整支出计划", "score": 88, "tags": ["integrity", "diligent", "logical"], "intent": "help" },
+      { "id": "b", "label": "为花完预算突击采购不需要的东西", "score": 30, "tags": ["dishonest", "risky"], "intent": "oppose" },
+      { "id": "c", "label": "虚列支出完成任务", "score": 24, "tags": ["dishonest"], "intent": "oppose" }
+    ] },
+    { "id": "civil_major_em_3", "style": "civil", "major": "经济管理", "difficulty": 3, "question": "你负责的招商项目数据看起来很漂亮，但你知道部分企业并未实际落地，你会？", "options": [
+      { "id": "a", "label": "如实区分意向与落地数据，向领导说明并优化后续跟踪机制", "score": 93, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "按漂亮数字上报，反正考核看数字", "score": 26, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "把责任归给企业方", "score": 38, "tags": ["selfish"], "intent": "neutral" }
+    ] },
+
+    { "id": "civil_major_law_1", "style": "civil", "major": "法学", "difficulty": 1, "question": "群众咨询一个你不确定答案的政策问题，你会？", "options": [
+      { "id": "a", "label": "查阅权威文件后答复，不确定处明确说明并指引咨询渠道", "score": 90, "tags": ["integrity", "diligent", "honest"], "intent": "help" },
+      { "id": "b", "label": "随便给个说法，先打发走", "score": 32, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "让群众自己去网上查", "score": 46, "tags": ["indifference"], "intent": "neutral" }
+    ] },
+    { "id": "civil_major_law_2", "style": "civil", "major": "法学", "difficulty": 2, "question": "一项政策你怀疑与上级法规冲突，你会怎么处理？", "options": [
+      { "id": "a", "label": "查证法条依据，按程序提出合法性审查建议并保留意见", "score": 92, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "既然是领导定的，照办即可", "score": 36, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "在私下抱怨但不作为", "score": 40, "tags": ["avoidance"], "intent": "watch" }
+    ] },
+    { "id": "civil_major_law_3", "style": "civil", "major": "法学", "difficulty": 3, "question": "办理案件中，一位老同事请你'通融一下'，你会？", "options": [
+      { "id": "a", "label": "坚持依法依规办理，向老同事解释原因并保持良好关系", "score": 91, "tags": ["integrity", "honest", "loyalty"], "intent": "help" },
+      { "id": "b", "label": "看在人情份上通融一次", "score": 28, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "生硬拒绝并疏远对方", "score": 52, "tags": ["assertive"], "intent": "neutral" }
+    ] },
+
+    { "id": "civil_major_cm_1", "style": "civil", "major": "文学传媒", "difficulty": 1, "question": "单位公众号要发布一篇宣传稿，你会怎么把关？", "options": [
+      { "id": "a", "label": "核对事实、措辞与导向，重要内容履行审批程序", "score": 90, "tags": ["integrity", "diligent"], "intent": "help" },
+      { "id": "b", "label": "赶时间先发，有问题再删", "score": 36, "tags": ["risky"], "intent": "oppose" },
+      { "id": "c", "label": "全部交给领导审，自己不把关", "score": 50, "tags": ["avoidance"], "intent": "neutral" }
+    ] },
+    { "id": "civil_major_cm_2", "style": "civil", "major": "文学传媒", "difficulty": 2, "question": "一篇稿件被指出可能引发误解，你会？", "options": [
+      { "id": "a", "label": "核实后及时更正并说明，复盘审核环节", "score": 90, "tags": ["honest", "integrity", "diligent"], "intent": "help" },
+      { "id": "b", "label": "悄悄修改，不作说明", "score": 42, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "有争议才有热度，保留原样", "score": 34, "tags": ["risky"], "intent": "neutral" }
+    ] },
+    { "id": "civil_major_cm_3", "style": "civil", "major": "文学传媒", "difficulty": 3, "question": "上级希望宣传稿突出某项成绩，但你知道数据有水分，你会？", "options": [
+      { "id": "a", "label": "如实说明数据来源与口径，用经得起核查的事实来呈现成绩", "score": 92, "tags": ["integrity", "honest"], "intent": "help" },
+      { "id": "b", "label": "按上级要求写，出了问题他负责", "score": 26, "tags": ["dishonest"], "intent": "oppose" },
+      { "id": "c", "label": "模糊处理数据，避免直接冲突", "score": 44, "tags": ["risky"], "intent": "neutral" }
+    ] },
+
+    { "id": "civil_major_other_1", "style": "civil", "major": "软件工程", "difficulty": 1, "question": "单位内部系统上线后同事反映不好用，你会？", "options": [
+      { "id": "a", "label": "收集具体反馈，按影响面排序优化并说明排期", "score": 89, "tags": ["helpful", "diligent"], "intent": "help" },
+      { "id": "b", "label": "他们不适应而已，不用改", "score": 38, "tags": ["indifference"], "intent": "oppose" },
+      { "id": "c", "label": "把锅甩给供应商", "score": 40, "tags": ["selfish"], "intent": "neutral" }
+    ] },
+    { "id": "civil_major_other_2", "style": "civil", "major": "电子信息", "difficulty": 2, "question": "负责的办公设备采购，你发现报价明显偏高，你会？", "options": [
+      { "id": "a", "label": "多方比价并核实配置，按采购流程选择性价比合理的方案", "score": 91, "tags": ["integrity", "diligent", "logical"], "intent": "help" },
+      { "id": "b", "label": "选熟悉的供应商，省事", "score": 42, "tags": ["selfish"], "intent": "neutral" },
+      { "id": "c", "label": "按最高报价采购，反正不是自己的钱", "score": 26, "tags": ["dishonest"], "intent": "oppose" }
+    ] },
+    { "id": "civil_major_other_3", "style": "civil", "major": "机械工程", "difficulty": 2, "question": "你负责的公共设施出现安全隐患，但维修预算不足，你会？", "options": [
+      { "id": "a", "label": "先采取临时防护措施并警示群众，同时如实上报申请专项维修资金", "score": 92, "tags": ["integrity", "honest", "diligent"], "intent": "help" },
+      { "id": "b", "label": "问题不暴露就先不管", "score": 28, "tags": ["dishonest", "risky"], "intent": "oppose" },
+      { "id": "c", "label": "贴个告示就完事", "score": 44, "tags": ["avoidance"], "intent": "neutral" }
+    ] },
+    { "id": "civil_major_other_4", "style": "civil", "major": "自动化", "difficulty": 3, "question": "单位引进自动化设备节省人力，但会导致部分同事转岗，你会？", "options": [
+      { "id": "a", "label": "客观评估效益与影响，建议配套转岗培训与安置方案后再推进", "score": 91, "tags": ["integrity", "helpful", "diligent"], "intent": "help" },
+      { "id": "b", "label": "效率优先，转岗是他们自己的事", "score": 36, "tags": ["selfish"], "intent": "oppose" },
+      { "id": "c", "label": "为避免矛盾，干脆不引进", "score": 50, "tags": ["avoidance"], "intent": "watch" }
+    ] }
+  ]
+}
