@@ -11,7 +11,7 @@
 站内已包含的 SEO 配置：
 
 - `apps/web/index.html`：description / keywords / canonical / Open Graph / Twitter / JSON-LD，以及 `__SITE_URL__` 占位符
-- `apps/web/scripts/prerender.mjs`：构建后用 Vite SSR 把首页渲染为静态 HTML 注入 `dist/index.html`，同时把占位符替换为真实域名，并生成 `404.html` 供 SPA 深链回退
+- `apps/web/scripts/prerender.mjs`：构建后用 Vite SSR 把首页渲染为静态 HTML 注入 `dist/index.html`，同时把占位符替换为真实域名，并生成 `game/index.html` 与 `404.html` 供前端路由直接访问/刷新
 - `apps/web/public/`：`sitemap.xml`、`robots.txt`、`og-image.svg`
 - `.github/workflows/deploy-pages.yml`：每次推送 `master` 自动 typecheck / test / build 并部署到 GitHub Pages
 
@@ -50,7 +50,7 @@ GitHub Pages 项目站点运行在 `/workplace-roguelike/` 子路径下：
 
 - `apps/web/vite.config.ts` 的 `base` 读取环境变量 `BASE_PATH`
 - `apps/web/src/main.tsx` 的 `BrowserRouter` 使用 `import.meta.env.BASE_URL` 作为 `basename`
-- `dist/404.html` 让 `/workplace-roguelike/game` 等前端路由刷新时仍能加载应用（HTTP 状态码为 404，但页面可正常游玩）
+- `dist/game/index.html` 让 `/workplace-roguelike/game/` 直接返回 200 并能加载应用；未知路径由 `dist/404.html` 回退渲染
 
 如果以后仓库改名或绑定自定义域名，同步修改 `.github/workflows/deploy-pages.yml` 里的 `SITE_URL` 与 `BASE_PATH`（根域名则设 `BASE_PATH: /`）。
 

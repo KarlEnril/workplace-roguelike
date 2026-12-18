@@ -3,7 +3,7 @@
 // 站点地址来源：环境变量 SITE_URL > 默认占位（部署时务必设置 SITE_URL）
 
 import { createServer } from 'vite';
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -35,8 +35,12 @@ async function main() {
   html = html.replace('__PRERENDER_CONTENT__', staticHome);
   html = html.split(placeholder).join(siteUrl);
   await writeFile(indexPath, html, 'utf8');
-  // GitHub Pages 等静态托管：未知路径回退到 404.html，让 /game 等前端路由可直接刷新
+  // GitHub Pages 等静态托管：未知路径回退到 404.html，让前端路由可直接刷新
   await writeFile(path.join(distDir, '404.html'), html, 'utf8');
+  // 为 /game/ 生成真实入口，静态托管下直接访问返回 200（canonical 仍指向首页）
+  const gameDir = path.join(distDir, 'game');
+  await mkdir(gameDir, { recursive: true });
+  await writeFile(path.join(gameDir, 'index.html'), html, 'utf8');
 
   // 同步替换 SEO 静态文件中的站点地址占位符
   for (const name of ['robots.txt', 'sitemap.xml']) {
