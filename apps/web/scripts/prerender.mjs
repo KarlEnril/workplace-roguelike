@@ -35,6 +35,8 @@ async function main() {
   html = html.replace('__PRERENDER_CONTENT__', staticHome);
   html = html.split(placeholder).join(siteUrl);
   await writeFile(indexPath, html, 'utf8');
+  // GitHub Pages 等静态托管：未知路径回退到 404.html，让 /game 等前端路由可直接刷新
+  await writeFile(path.join(distDir, '404.html'), html, 'utf8');
 
   // 同步替换 SEO 静态文件中的站点地址占位符
   for (const name of ['robots.txt', 'sitemap.xml']) {
